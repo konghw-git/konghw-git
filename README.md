@@ -1,56 +1,45 @@
-<div align="center">
+# <img src="assets/profile-header.svg" width="100%" alt="konghw · 上海交通大学 · 大模型后训练与 Agent 评测">
 
-# Hi, I'm konghw
+我在上海交通大学，研究大模型后训练和 Agent 评测。我关心两个连在一起的问题：**怎样的训练信号能让模型学会目标能力？又该怎样验证它真的学会了？**
 
-上海交通大学 · 大模型后训练与评测 · Agent 算法与评测<br>
-<sub>SJTU · LLM post-training & evaluation · agent algorithms & evaluation</sub>
+## 研究方向 · Research
 
-</div>
+| 方向 | 怎么训练 | 怎么评测 |
+| --- | --- | --- |
+| **大语言模型** | 用监督微调（SFT）和强化学习做后训练，设计与目标能力匹配的奖励 | 检查评测集能否测到目标能力、判分是否可靠、结论能否复现 |
+| **工具调用 Agent** | 训练智能体选择工具、利用返回结果完成多步决策 | 搭建评测环境，沿执行轨迹检查每一步的决策 |
 
-## 在做什么 · What I work on
+<sub>I study post-training for language models and tool-using agents, with a focus on reward design, reliable benchmarks, and trajectory-level evaluation.</sub>
 
-两条线，每条都是「怎么训」和「怎么测」一起做：训练信号要对准目标能力，评测分数要真的测到这个能力。<br>
-<sub>Two threads, each covering both how to train and how to measure: training signals should target the capability, and scores should actually measure it.</sub>
+## 个人作品 · Selected project
 
-| | 算法 · Algorithms | 评测 · Evaluation |
-|---|---|---|
-| **大模型 · LLMs** | SFT 与强化学习后训练、奖励设计<br><sub>SFT, RL-based post-training, reward design</sub> | 评测集效度、判分可靠性、结论可复现<br><sub>benchmark validity, judge reliability, reproducibility</sub> |
-| **Agent · Agents** | 工具调用与多步决策智能体的训练<br><sub>training tool-using, multi-step agents</sub> | 轨迹级评测与环境搭建<br><sub>trajectory-level evaluation and environments</sub> |
+### [日盈 Gain](https://github.com/konghw-git/OpenAssetBoard)
 
-业余写一些**本地优先的个人软件**：数据只留在自己的设备上，没有账号，没有云，没有广告。<br>
-<sub>On the side: local-first personal software. Your data stays on your device. No account, no cloud, no ads.</sub>
+一个本地优先的个人生活看板。平时随手记一笔开销，月底核对各个账户的余额，就能看清净资产的变化。待办、日记和笔记放在一起，每周复盘时也能翻回当时的记录。
 
-## 作品 · Projects
+**[打开网页版](https://gain.magnusk.top/)**　·　**[下载 Android 版](https://github.com/konghw-git/OpenAssetBoard/releases/latest)**　·　[查看源码](https://github.com/konghw-git/OpenAssetBoard)
 
-<a href="https://github.com/konghw-git/OpenAssetBoard">
-  <img src="assets/rizing-banner-dark.webp" width="100%" alt="日盈 Gain · OpenAssetBoard">
-</a>
+<img src="assets/rizing-overview-dark.webp" width="24%" alt="日盈的净资产与账户总览"> <img src="assets/rizing-todo-dark.webp" width="24%" alt="今日待办"> <img src="assets/rizing-diary-dark.webp" width="24%" alt="每日日记"> <img src="assets/rizing-notes-dark.webp" width="24%" alt="按主题整理的笔记">
 
-<img src="assets/rizing-overview-dark.webp" width="24%" alt="资产总览"> <img src="assets/rizing-todo-dark.webp" width="24%" alt="待办"> <img src="assets/rizing-diary-dark.webp" width="24%" alt="日记"> <img src="assets/rizing-notes-dark.webp" width="24%" alt="笔记">
+Android 端默认无需账号，数据保存在本机。需要跨设备时，可以连接自建同步服务，在手机和浏览器之间继续记录。
+<sub>Gain is a local-first app for tracking net worth, tasks, and daily notes. Optional sync connects Android and the web.</sub>
 
-**[日盈 Gain · OpenAssetBoard](https://github.com/konghw-git/OpenAssetBoard)** — 日日行动，日日有盈。本地优先的 Android 个人 App：资产看板 + 记账 + 待办 + 日记 + 笔记。一次盘点 60 秒看清净资产，下拉即记一笔账，Things 3 式待办与可靠的到点提醒，可自定义的每日打卡，一天一篇的日记和每周复盘，体重与饮食热量记录。1.0 起换上暖色玻璃拟态界面与成套动效。应用内在线更新。Kotlin · Jetpack Compose · Room，541 个单元测试。<br>
-<sub>Act every day, gain every day. A local-first Android app: net worth board, quick bookkeeping, Things-style todos with reliable reminders, daily habits you set yourself, a daily diary with weekly reviews, notes, body metrics and calorie tracking. Since 1.0 it wears a warm glass interface with motion throughout, and it updates itself from GitHub releases. Kotlin · Jetpack Compose · Room, 541 unit tests.</sub>
+## 常用工具 · Toolkit
 
-## 技术栈 · Stack
+| 研究与实验 | 应用开发 |
+| --- | --- |
+| Python · PyTorch · Hugging Face · Linux | Kotlin · Jetpack Compose · Room |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## 联系 · Contact
-
-[![Email](https://img.shields.io/badge/17612571533%40163.com-C71D23?style=flat-square&logo=maildotru&logoColor=white)](mailto:17612571533@163.com)
-
-<br>
+**联系 · Contact**　[17612571533@163.com](mailto:17612571533@163.com)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/konghw-git/konghw-git/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/konghw-git/konghw-git/output/github-snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/konghw-git/konghw-git/output/github-snake.svg">
+  <img width="100%" alt="以贪吃蛇动画展示的 GitHub 贡献记录" src="https://raw.githubusercontent.com/konghw-git/konghw-git/output/github-snake.svg">
 </picture>
 
-<sub>头像：用自部署的文生图模型生成的大肥鱼／鲸鱼娘同人图。角色原始形象「上善无形」，DeepSeek 女仆形象二次设计「ZipZipPipe」（[Pixiv](https://www.pixiv.net/artworks/148186519)，CC BY-NC-SA 4.0）。非官方同人形象，与 DeepSeek 无关。</sub>
+<details>
+<summary>头像与署名 · Avatar credits</summary>
+
+头像为用自部署文生图模型生成的大肥鱼／鲸鱼娘同人图。角色原始形象由「上善无形」创作，DeepSeek 女仆形象由「ZipZipPipe」二次设计（[Pixiv 原作](https://www.pixiv.net/artworks/148186519)，CC BY-NC-SA 4.0）。非官方同人形象，与 DeepSeek 无关。
+
+</details>
